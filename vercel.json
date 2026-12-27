@@ -1,0 +1,1 @@
+{"buildCommand":"sh build.sh","outputDirectory":"site","framework":null,"headers":[{"source":"/(.*).wasm","headers":[{"key":"Content-Type","value":"application/wasm"}]}]}
